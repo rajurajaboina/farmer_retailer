@@ -1,0 +1,47 @@
+[
+  {
+    "cropName": "Wheat",
+    "category": "Non-Perishable",
+    "image": "assets/crops/wheat.png"
+  },
+  {
+    "cropName": "Rice",
+    "category": "Non-Perishable",
+    "image": "assets/crops/rice.png"
+  },
+  {
+    "cropName": "Turmeric",
+    "category": "Non-Perishable",
+    "image": "assets/crops/turmeric.png"
+  },
+  {
+    "cropName": "Groundnut",
+    "category": "Non-Perishable",
+    "image": "assets/crops/groundnut.png"
+  },
+  {
+    "cropName": "Dry Chillies",
+    "category": "Non-Perishable",
+    "image": "assets/crops/chilli.png"
+  },
+  {
+    "cropName": "Coriander Seeds",
+    "category": "Non-Perishable",
+    "image": "assets/crops/coriander.png"
+  },
+  {
+    "cropName": "Onion",
+    "category": "Semi-Perishable",
+    "image": "assets/crops/onion.png"
+  },
+  {
+    "cropName": "Garlic",
+    "category": "Semi-Perishable",
+    "image": "assets/crops/garlic.png"
+  },
+  {
+    "cropName": "Potato",
+    "category": "Semi-Perishable",
+    "image": "assets/crops/potato.png"
+  }
+]
